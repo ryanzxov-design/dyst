@@ -36,9 +36,7 @@
     id: DystopiaPraetorianPDA
     ears: ClothingHeadsetAltDystopiaPraetorian
     suitstorage: DystopiaWeaponShotgunAA12
-  storage:
-    back:
-    - MagazineShotgunAA12
+    belt: DystopiaClothingBeltArmyWebbingPraetorian # 3 магазина к штатному оружию + полевая аптечка; сумка — в выборе снаряжения
 
 - type: job
   id: DystopiaPatrolCommand
@@ -71,10 +69,7 @@
     id: DystopiaPatrolCommandPDA
     ears: ClothingHeadsetDystopiaPatrol
     suitstorage: DystopiaWeaponRifleAKMSTactical
-  storage:
-    back:
-    - Magazine762x39AK
-    - Magazine762x39AK
+    belt: DystopiaClothingBeltArmyWebbingPatrolCommand # 3 магазина к штатному оружию + полевая аптечка; сумка — в выборе снаряжения
 
 - type: job
   id: DystopiaPatrolUnit
@@ -106,7 +101,4 @@
     id: DystopiaPatrolUnitPDA
     ears: ClothingHeadsetDystopiaPatrol
     suitstorage: DystopiaWeaponSMGMP5Tactical
-  storage:
-    back:
-    - Magazine9x19MP5
-    - Magazine9x19MP5
+    belt: DystopiaClothingBeltArmyWebbingPatrolUnit # 3 магазина к штатному оружию + полевая аптечка; сумка — в выборе снаряжения

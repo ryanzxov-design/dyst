@@ -1,0 +1,632 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Dystopia: армейская РПС (пустая и заполненная под каждую роль Внешнего Патруля: 3 магазина к штатному оружию
+# + полевая аптечка Стражи) и армейские рюкзак / вещмешок / сумка (олив). Самостоятельные копии ванильных
+# ClothingBeltMilitaryWebbing / ClothingBackpackMerc / Duffel / Satchel со своими спрайтами.
+# Сгенерировано: /tmp/claude-0/scripts/gear/gen_gear.py
+
+- type: entity
+  id: DystopiaClothingBeltArmyWebbing
+  name: army chest rig
+  description: Load-bearing chest rig with magazine and medkit pouches. Contents hold up well against blasts.
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Clothing
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    slots: [ belt ]
+    equipSound:
+      path: /Audio/Items/belt_equip.ogg
+    quickEquip: false
+  - type: ExplosionResistance
+    damageCoefficient: 0.1
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: StaticPrice
+    price: 500
+  - type: Storage
+    maxItemSize: Normal
+    defaultStorageOrientation: Vertical
+    grid:
+    - 0,0,7,1
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,7,1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: PhysicalComposition
+    materialComposition:
+      Cloth: 50
+  - type: Tag
+    tags: [ WhitelistChameleon ]
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}
+  - type: Contraband
+    severity: Corvax431
+    allowedDepartments: [ Security ]
+    allowedJobs: []
+
+- type: entity
+  id: DystopiaClothingBeltArmyWebbingPatrolUnit
+  name: army chest rig
+  description: Load-bearing chest rig with magazine and medkit pouches. Contents hold up well against blasts.
+  suffix: Единица
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Clothing
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    slots: [ belt ]
+    equipSound:
+      path: /Audio/Items/belt_equip.ogg
+    quickEquip: false
+  - type: ExplosionResistance
+    damageCoefficient: 0.1
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: StaticPrice
+    price: 500
+  - type: Storage
+    maxItemSize: Normal
+    defaultStorageOrientation: Vertical
+    grid:
+    - 0,0,7,1
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,7,1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: PhysicalComposition
+    materialComposition:
+      Cloth: 50
+  - type: Tag
+    tags: [ WhitelistChameleon ]
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}
+  - type: Contraband
+    severity: Corvax431
+    allowedDepartments: [ Security ]
+    allowedJobs: []
+  - type: StorageFill
+    contents:
+    - id: Magazine9x19MP5
+      amount: 3
+    - id: DystopiaGuardFieldMedkitFilled
+
+- type: entity
+  id: DystopiaClothingBeltArmyWebbingPatrolCommand
+  name: army chest rig
+  description: Load-bearing chest rig with magazine and medkit pouches. Contents hold up well against blasts.
+  suffix: Командная единица
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Clothing
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    slots: [ belt ]
+    equipSound:
+      path: /Audio/Items/belt_equip.ogg
+    quickEquip: false
+  - type: ExplosionResistance
+    damageCoefficient: 0.1
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: StaticPrice
+    price: 500
+  - type: Storage
+    maxItemSize: Normal
+    defaultStorageOrientation: Vertical
+    grid:
+    - 0,0,7,1
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,7,1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: PhysicalComposition
+    materialComposition:
+      Cloth: 50
+  - type: Tag
+    tags: [ WhitelistChameleon ]
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}
+  - type: Contraband
+    severity: Corvax431
+    allowedDepartments: [ Security ]
+    allowedJobs: []
+  - type: StorageFill
+    contents:
+    - id: Magazine762x39AK
+      amount: 3
+    - id: DystopiaGuardFieldMedkitFilled
+
+- type: entity
+  id: DystopiaClothingBeltArmyWebbingPraetorian
+  name: army chest rig
+  description: Load-bearing chest rig with magazine and medkit pouches. Contents hold up well against blasts.
+  suffix: Преторианец
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Clothing
+    sprite: _Dystopia/Clothing/Belt/army_webbing.rsi
+    slots: [ belt ]
+    equipSound:
+      path: /Audio/Items/belt_equip.ogg
+    quickEquip: false
+  - type: ExplosionResistance
+    damageCoefficient: 0.1
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: StaticPrice
+    price: 500
+  - type: Storage
+    maxItemSize: Normal
+    defaultStorageOrientation: Vertical
+    grid:
+    - 0,0,7,1
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,7,1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: PhysicalComposition
+    materialComposition:
+      Cloth: 50
+  - type: Tag
+    tags: [ WhitelistChameleon ]
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}
+  - type: Contraband
+    severity: Corvax431
+    allowedDepartments: [ Security ]
+    allowedJobs: []
+  - type: StorageFill
+    contents:
+    - id: MagazineShotgunAA12
+      amount: 3
+    - id: DystopiaGuardFieldMedkitFilled
+
+- type: entity
+  id: DystopiaClothingBackpackArmy
+  name: army backpack
+  description: An olive backpack with plenty of pockets and straps. External Patrol issue.
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Back/army_backpack.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Item
+    size: Colossal
+  - type: Clothing
+    quickEquip: false
+    slots: [ back ]
+  - type: Storage
+    grid:
+    - 0,0,6,3
+    maxItemSize: Huge
+    blacklist:
+      tags: [ TrashBag, TrashBagHolding ]
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: UseDelay
+    delay: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: Tag
+    tags: [ WhitelistChameleon, Backpack ]
+  - type: StaticPrice
+    price: 10
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}
+
+- type: entity
+  id: DystopiaClothingBackpackDuffelArmy
+  name: army duffel bag
+  description: A large olive duffel bag. Holds a lot, slows you down when running.
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Back/army_duffel.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,7,4
+    blacklist:
+      tags: [ TrashBag, TrashBagHolding ]
+  - type: ClothingSpeedModifier
+    walkModifier: 1
+    sprintModifier: 0.9
+  - type: HeldSpeedModifier
+  - type: Item
+    size: Colossal
+  - type: Clothing
+    quickEquip: false
+    slots: [ back ]
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: UseDelay
+    delay: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: Tag
+    tags: [ WhitelistChameleon, Backpack ]
+  - type: StaticPrice
+    price: 10
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}
+
+- type: entity
+  id: DystopiaClothingBackpackSatchelArmy
+  name: army satchel
+  description: An olive canvas shoulder satchel.
+  components:
+  - type: Sprite
+    sprite: _Dystopia/Clothing/Back/army_satchel.rsi
+    state: icon
+    drawdepth: Items
+    noRot: false
+  - type: Storage
+    grid:
+    - 0,0,1,3
+    - 3,0,6,3
+    - 8,0,9,3
+    maxItemSize: Huge
+    blacklist:
+      tags: [ TrashBag, TrashBagHolding ]
+  - type: Item
+    size: Colossal
+  - type: Clothing
+    quickEquip: false
+    slots: [ back ]
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: UseDelay
+    delay: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+    worn: false
+    examine: explosion-resistance-contents-coefficient-value
+  - type: Tag
+    tags: [ WhitelistChameleon, Backpack ]
+  - type: StaticPrice
+    price: 10
+  - type: FlavorProfile
+    flavors: [ fiber ]
+  - type: Animateable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: EmitSoundOnCollide
+    sound:
+      collection: WeakHit
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/drop.ogg
+      params:
+        volume: 2
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: CollisionWake
+  - type: GravityAffected
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 20
+        mask: [ ItemMask ]
+        restitution: 0.3
+        friction: 0.2
+  - type: Pullable
+  - type: DamageExaminable
+  - type: Rotatable
+    increment: 30
+  - type: GroupExamine
+  - type: Armor
+    modifiers: {}

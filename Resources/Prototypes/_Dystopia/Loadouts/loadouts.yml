@@ -172,19 +172,19 @@
   id: JobDystopiaPraetorian
   groups:
   - Inventory # Corvax-Loadouts
-  - SecurityBackpack
+  - DystopiaPatrolBack
 
 - type: roleLoadout
   id: JobDystopiaPatrolCommand
   groups:
   - Inventory # Corvax-Loadouts
-  - SecurityBackpack
+  - DystopiaPatrolBack
 
 - type: roleLoadout
   id: JobDystopiaPatrolUnit
   groups:
   - Inventory # Corvax-Loadouts
-  - SecurityBackpack
+  - DystopiaPatrolBack
 
 - type: roleLoadout
   id: JobDystopiaChiefSanitaryDoctor
@@ -293,3 +293,27 @@
   - DystopiaGuardBelt
   - DystopiaGuardSidearmInvestigator
   - DystopiaGuardHeadInvestigator
+
+# --- Внешний Патруль: армейские сумки на выбор (РПС с магазинами и аптечкой — в startingGear)
+- type: loadoutGroup
+  id: DystopiaPatrolBack
+  name: loadout-group-dystopia-patrol-back
+  loadouts:
+  - DystopiaPatrolBackpack
+  - DystopiaPatrolDuffel
+  - DystopiaPatrolSatchel
+
+- type: loadout
+  id: DystopiaPatrolBackpack
+  equipment:
+    back: DystopiaClothingBackpackArmy
+
+- type: loadout
+  id: DystopiaPatrolDuffel
+  equipment:
+    back: DystopiaClothingBackpackDuffelArmy
+
+- type: loadout
+  id: DystopiaPatrolSatchel
+  equipment:
+    back: DystopiaClothingBackpackSatchelArmy
