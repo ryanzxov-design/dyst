@@ -26,10 +26,12 @@
         - MachineMask
         layer:
         - MachineLayer
+  - type: SpriteFade
   - type: Sprite
     sprite: _Dystopia/Structures/FleshCult/cradle.rsi
     noRot: true
-    drawdepth: Mobs
+    drawdepth: Overdoors
+    offset: 0,1.25
     layers:
     - state: base
     - state: glow
