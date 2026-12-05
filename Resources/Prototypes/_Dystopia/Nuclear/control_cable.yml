@@ -44,13 +44,13 @@
     drawdepth: ThinWire
     visible: false
     color: "#7cb8e8"
-    sprite: Structures/Power/Cables/lv_cable.rsi
+    sprite: _Dystopia/Structures/Nuclear/control_line.rsi
     state: lvcable_0
   - type: SubFloorHide
   - type: CableVis
     node: power
   - type: Icon
-    sprite: Structures/Power/Cables/lv_cable.rsi
+    sprite: _Dystopia/Structures/Nuclear/control_line.rsi
     state: lvcable_4
   - type: NodeContainer
     nodes:
